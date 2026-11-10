@@ -28,6 +28,7 @@
 <symbol id="i-scale" viewBox="0 0 24 24"><svg class="lucide lucide-scale" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="M7 21h10" /> <path d="M12 3v18" /> <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></symbol>
 <symbol id="i-file-check" viewBox="0 0 24 24"><svg class="lucide lucide-file-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="m9 15 2 2 4-4" /></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><svg class="lucide lucide-phone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
+<symbol id="i-message-square-text" viewBox="0 0 24 24"><svg class="lucide lucide-message-square-text" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /> <path d="M13 8H7" /> <path d="M17 12H7" /></symbol>
 <symbol id="i-message-circle" viewBox="0 0 24 24"><svg class="lucide lucide-message-circle" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol>
 <symbol id="i-map-pin" viewBox="0 0 24 24"><svg class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
 <symbol id="i-shield-check" viewBox="0 0 24 24"><svg class="lucide lucide-shield-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
@@ -80,7 +81,7 @@
       <a href="/check/" data-nav="check" class="gnb-check"><svg class="ic ic-sm"><use href="#i-list-checks"/></svg>상담 체크리스트</a>
       <a href="/column/" data-nav="column">칼럼</a>
       <a href="/location.html" data-nav="location">오시는 길</a>
-      <a class="gnb-call" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>010-4892-0921</a>
+      <a class="gnb-call" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>문자 010-4892-0921</a>
     </nav>
     <button class="gnb-toggle" id="gnbToggle" aria-label="메뉴 열기" aria-expanded="false">
       <svg class="ic ic-open"><use href="#i-menu"/></svg><svg class="ic ic-close"><use href="#i-x"/></svg>
@@ -218,10 +219,10 @@
       </div>
       <section class="faq"><h2>자주 묻는 질문</h2><details><summary>올림픽파크포레온은 11월 27일이 지나면 바로 팔 수 있습니까?<svg class="ic ic-sm"><use href="#i-plus"/></svg></summary><p>2024년 11월 27일에 입주해 2년을 계속 산 집이라면 2026년 11월 27일 이후 매도할 수 있습니다(주택법 제57조의2). 다만 등기부의 거주의무 부기등기를 말소해야 양도할 수 있고(시행령 제60조의2), 전세를 먼저 놓은 집은 입주한 날부터 2년을 채워야 합니다.</p></details><details><summary>전세만 놓고 직접 살지 않았는데 1세대 1주택 비과세를 받을 수 있습니까?<svg class="ic ic-sm"><use href="#i-plus"/></svg></summary><p>강동구가 조정대상지역에서 풀려 있던 2023년 1월 5일부터 2025년 10월 15일 사이에 잔금을 내 취득했다면 거주요건이 붙지 않아, 다른 집이 없는 1세대는 2년 보유로 비과세 요건을 갖출 수 있습니다(소득세법 시행령 제154조 제1항). 2025년 10월 16일 이후 계약해 산 분은 2년 거주가 필요합니다.</p></details><details><summary>실거주 2년을 채우자마자 팔면 세금에서 손해가 있습니까?<svg class="ic ic-sm"><use href="#i-plus"/></svg></summary><p>비과세는 양도가액 12억원 해당분까지만 적용되고, 12억원을 넘는 부분의 장기보유특별공제는 3년 이상 보유해야 받습니다(소득세법 제95조 제2항). 2024년 11월 27일 잔금 기준 3년은 2027년 11월 27일에 차므로, 그 전에 팔면 초과분에 공제가 없습니다. 59㎡를 26억원에 판다고 가정하면 1년 차이로 세금이 9,036만원 달라집니다.</p></details></section>
       <div class="article-banner">
-        <img src="banner.png" alt="에덴택스 상담 안내 - 국세청 출신 정재욱 세무사, 전화 010-4892-0921, 카카오톡 edentax" loading="lazy">
+        <img src="banner.png" alt="에덴택스 상담 안내 - 국세청 출신 정재욱 세무사, 문자 010-4892-0921, 카카오톡 채널 에덴택스" loading="lazy">
         <div class="article-banner-links">
-          <a class="btn btn-primary" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>전화 상담 010-4892-0921</a>
-          <a class="btn btn-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 edentax</a>
+          <a class="btn btn-primary" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>문자 상담 010-4892-0921</a>
+          <a class="btn btn-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 채널 에덴택스</a>
         </div>
       </div>
       <p class="article-foot"><svg class="ic ic-sm"><use href="#i-circle-alert"/></svg>이 글은 2026년 11월 기준 법령과 자료를 바탕으로 작성했습니다. 개별 상황에 따라 세금이 달라질 수 있으니 신고 전 전문가와 확인하시기 바랍니다.</p>
@@ -233,7 +234,7 @@
         <p class="author-badge"><svg class="ic ic-sm"><use href="#i-badge-check"/></svg>국세청 출신 세무사</p>
         <p class="author-name">정재욱 세무사</p>
         <p class="author-desc">양도·상속·증여 등 재산세 전문 세무사</p>
-        <a class="btn btn-primary btn-block" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>010-4892-0921</a>
+        <a class="btn btn-primary btn-block" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>010-4892-0921</a>
         <a class="btn btn-kakao btn-block" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 상담</a>
       </div>
     </aside>
@@ -245,7 +246,7 @@
     <div class="sec-head sec-head-row"><div><p class="kicker">MORE</p><h2>다른 칼럼</h2></div><a class="link-more" href="/column/">칼럼 전체 보기<svg class="ic ic-sm"><use href="#i-arrow-right"/></svg></a></div>
     <div class="col-tiles">
 <a class="col-card col-tile" href="/column/eunma-urgent-sale-tax-calendar/" data-anim="up" data-cat="부동산">
-  <div class="col-thumb"><img src="/column/eunma-urgent-sale-tax-calendar/thumbnail.png" alt="은마아파트 급매와 세금 날짜: 관리처분계획 인가일·2027년 말 장기보유공제·반포124 청약 (2026년 11월)" loading="lazy" width="640" height="640"></div>
+  <div class="col-thumb"><img src="/column/eunma-urgent-sale-tax-calendar/thumb.webp" alt="은마아파트 급매와 세금 날짜: 관리처분계획 인가일·2027년 말 장기보유공제·반포124 청약 (2026년 11월)" loading="lazy" width="640" height="640"></div>
   <div class="col-body">
     <span class="col-cat">부동산</span>
     <h3>은마아파트 급매와 세금 날짜: 관리처분계획 인가일·2027년 말 장기보유공제·반포124 청약 (2026년 11월)</h3>
@@ -254,7 +255,7 @@
   </div>
 </a>
 <a class="col-card col-tile" href="/column/noryangjin-newtown-site-visit/" data-anim="up" data-delay="1" data-cat="부동산">
-  <div class="col-thumb"><img src="/column/noryangjin-newtown-site-visit/thumbnail.png" alt="노량진뉴타운 8개 구역, 지금 사면 조합원이 될까: 구역별 지위양도 제한과 당첨자 처분기한 (2026년 11월)" loading="lazy" width="640" height="640"></div>
+  <div class="col-thumb"><img src="/column/noryangjin-newtown-site-visit/thumb.webp" alt="노량진뉴타운 8개 구역, 지금 사면 조합원이 될까: 구역별 지위양도 제한과 당첨자 처분기한 (2026년 11월)" loading="lazy" width="640" height="640"></div>
   <div class="col-body">
     <span class="col-cat">부동산</span>
     <h3>노량진뉴타운 8개 구역, 지금 사면 조합원이 될까: 구역별 지위양도 제한과 당첨자 처분기한 (2026년 11월)</h3>
@@ -263,7 +264,7 @@
   </div>
 </a>
 <a class="col-card col-tile" href="/column/redevelopment-risk-past-cases/" data-anim="up" data-delay="2" data-cat="부동산">
-  <div class="col-thumb"><img src="/column/redevelopment-risk-past-cases/thumbnail.png" alt="재개발 구역은 어느 단계에서 멈췄나: 구역 해제·현금청산·프리미엄 하락 과거 사례와 매수 전 세금 (2026년 11월)" loading="lazy" width="640" height="640"></div>
+  <div class="col-thumb"><img src="/column/redevelopment-risk-past-cases/thumb.webp" alt="재개발 구역은 어느 단계에서 멈췄나: 구역 해제·현금청산·프리미엄 하락 과거 사례와 매수 전 세금 (2026년 11월)" loading="lazy" width="640" height="640"></div>
   <div class="col-body">
     <span class="col-cat">부동산</span>
     <h3>재개발 구역은 어느 단계에서 멈췄나: 구역 해제·현금청산·프리미엄 하락 과거 사례와 매수 전 세금 (2026년 11월)</h3>
@@ -286,8 +287,8 @@
       <a class="btn btn-ghost cta-check" href="/check/"><svg class="ic"><use href="#i-list-checks"/></svg>상담 체크리스트로 먼저 확인하기</a>
     </div>
     <div class="cta-cards">
-      <a class="cta-card" href="tel:01048920921" data-anim="up" data-delay="1"><span class="cta-ic"><svg class="ic"><use href="#i-phone"/></svg></span><span class="cta-txt"><small>전화 상담</small><strong>010-4892-0921</strong></span></a>
-      <a class="cta-card cta-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener" data-anim="up" data-delay="2"><span class="cta-ic"><svg class="ic"><use href="#i-message-circle"/></svg></span><span class="cta-txt"><small>카카오톡 상담</small><strong>edentax</strong></span></a>
+      <a class="cta-card" href="sms:01048920921" data-anim="up" data-delay="1"><span class="cta-ic"><svg class="ic"><use href="#i-message-square-text"/></svg></span><span class="cta-txt"><small>문자 상담</small><strong>010-4892-0921</strong></span></a>
+      <a class="cta-card cta-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener" data-anim="up" data-delay="2"><span class="cta-ic"><svg class="ic"><use href="#i-message-circle"/></svg></span><span class="cta-txt"><small>카카오톡 채널</small><strong>에덴택스</strong></span></a>
       <a class="cta-card" href="mailto:admin@edentax.kr" data-anim="up" data-delay="3"><span class="cta-ic"><svg class="ic"><use href="#i-file-text"/></svg></span><span class="cta-txt"><small>이메일 · 자료 보내기</small><strong>admin@edentax.kr</strong></span></a>
     </div>
   </div>
@@ -313,7 +314,7 @@
       <div class="f-info">
         <p>에덴택스 · 대표 세무사 정재욱</p>
         <p>서울시 강남구 테헤란로 151, 1202호 (역삼역 5번 출구 인근)</p>
-        <p>전화 010-4892-0921 · 팩스 0504-338-1208 · 이메일 admin@edentax.kr · 카카오톡 edentax</p>
+        <p>문자 010-4892-0921 · 팩스 0504-338-1208 · 이메일 admin@edentax.kr · 카카오톡 채널 에덴택스</p>
       </div>
       <nav class="f-menu" aria-label="사이트 메뉴">
         <a href="/about.html">에덴택스 소개</a><a href="/services.html">업무영역</a><a href="/check/">상담 체크리스트</a><a href="/column/">칼럼</a><a href="/location.html">오시는 길</a>
@@ -326,7 +327,7 @@
 </footer>
 
 <div class="quick" id="quick" aria-label="빠른 상담">
-  <a href="tel:01048920921" class="q-call"><svg class="ic"><use href="#i-phone"/></svg><span>전화</span></a>
+  <a href="sms:01048920921" class="q-call"><svg class="ic"><use href="#i-message-square-text"/></svg><span>문자</span></a>
   <a href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener" class="q-kakao"><svg class="ic"><use href="#i-message-circle"/></svg><span>카카오톡</span></a>
   <a href="/column/" class="q-col"><svg class="ic"><use href="#i-book-open"/></svg><span>칼럼</span></a>
   <button type="button" class="q-top" id="toTop" aria-label="맨 위로"><svg class="ic"><use href="#i-arrow-up"/></svg></button>

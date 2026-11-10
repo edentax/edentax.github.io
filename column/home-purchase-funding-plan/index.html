@@ -28,6 +28,7 @@
 <symbol id="i-scale" viewBox="0 0 24 24"><svg class="lucide lucide-scale" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="M7 21h10" /> <path d="M12 3v18" /> <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></symbol>
 <symbol id="i-file-check" viewBox="0 0 24 24"><svg class="lucide lucide-file-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="m9 15 2 2 4-4" /></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><svg class="lucide lucide-phone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
+<symbol id="i-message-square-text" viewBox="0 0 24 24"><svg class="lucide lucide-message-square-text" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /> <path d="M13 8H7" /> <path d="M17 12H7" /></symbol>
 <symbol id="i-message-circle" viewBox="0 0 24 24"><svg class="lucide lucide-message-circle" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol>
 <symbol id="i-map-pin" viewBox="0 0 24 24"><svg class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
 <symbol id="i-shield-check" viewBox="0 0 24 24"><svg class="lucide lucide-shield-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
@@ -80,7 +81,7 @@
       <a href="/check/" data-nav="check" class="gnb-check"><svg class="ic ic-sm"><use href="#i-list-checks"/></svg>상담 체크리스트</a>
       <a href="/column/" data-nav="column">칼럼</a>
       <a href="/location.html" data-nav="location">오시는 길</a>
-      <a class="gnb-call" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>010-4892-0921</a>
+      <a class="gnb-call" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>문자 010-4892-0921</a>
     </nav>
     <button class="gnb-toggle" id="gnbToggle" aria-label="메뉴 열기" aria-expanded="false">
       <svg class="ic ic-open"><use href="#i-menu"/></svg><svg class="ic ic-close"><use href="#i-x"/></svg>
@@ -231,10 +232,10 @@
       </div>
       <section class="faq"><h2>자주 묻는 질문</h2><details><summary>서울에서 5억 원짜리 아파트를 사도 자금조달계획서를 내야 하나요?<svg class="ic ic-sm"><use href="#i-plus"/></svg></summary><p>네. 2026년 10월 현재 서울 25개 구 전체가 투기과열지구·조정대상지역이라 금액과 관계없이 계획서를 내고, 투기과열지구이므로 증빙서류도 첨부해야 합니다(부동산 거래신고법 시행령 별표 1).</p></details><details><summary>부모님께 받은 돈을 증여세 없이 받을 수 있나요?<svg class="ic ic-sm"><use href="#i-plus"/></svg></summary><p>성인 자녀는 부모 등 직계존속에게 10년간 합계 5,000만 원까지 증여재산공제를 받고, 혼인신고일 전후 2년 또는 자녀 출생일부터 2년 안이면 합쳐서 1억 원까지 따로 공제받습니다. 공제 범위 안이라도 신고해 두어야 계획서 증빙으로 쓸 수 있습니다.</p></details><details><summary>가족에게 무이자로 빌리면 증여세가 나오나요?<svg class="ic ic-sm"><use href="#i-plus"/></svg></summary><p>빌린 금액에 적정 이자율(연 4.6%)을 곱한 금액에서 실제 낸 이자를 뺀 이익이 1,000만 원 미만이면 그 이익에는 증여세를 매기지 않습니다. 다만 실제로 빌리고 갚는 거래라는 점을 차용증과 상환 기록으로 보여 줄 수 있어야 합니다.</p></details></section>
       <div class="article-banner">
-        <img src="banner.png" alt="에덴택스 상담 안내 - 국세청 출신 정재욱 세무사, 전화 010-4892-0921, 카카오톡 edentax" loading="lazy">
+        <img src="banner.png" alt="에덴택스 상담 안내 - 국세청 출신 정재욱 세무사, 문자 010-4892-0921, 카카오톡 채널 에덴택스" loading="lazy">
         <div class="article-banner-links">
-          <a class="btn btn-primary" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>전화 상담 010-4892-0921</a>
-          <a class="btn btn-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 edentax</a>
+          <a class="btn btn-primary" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>문자 상담 010-4892-0921</a>
+          <a class="btn btn-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 채널 에덴택스</a>
         </div>
       </div>
       <p class="article-foot"><svg class="ic ic-sm"><use href="#i-circle-alert"/></svg>이 글은 2026년 10월 기준 법령과 자료를 바탕으로 작성했습니다. 개별 상황에 따라 세금이 달라질 수 있으니 신고 전 전문가와 확인하시기 바랍니다.</p>
@@ -246,7 +247,7 @@
         <p class="author-badge"><svg class="ic ic-sm"><use href="#i-badge-check"/></svg>국세청 출신 세무사</p>
         <p class="author-name">정재욱 세무사</p>
         <p class="author-desc">양도·상속·증여 등 재산세 전문 세무사</p>
-        <a class="btn btn-primary btn-block" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>010-4892-0921</a>
+        <a class="btn btn-primary btn-block" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>010-4892-0921</a>
         <a class="btn btn-kakao btn-block" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 상담</a>
       </div>
     </aside>
@@ -299,8 +300,8 @@
       <a class="btn btn-ghost cta-check" href="/check/"><svg class="ic"><use href="#i-list-checks"/></svg>상담 체크리스트로 먼저 확인하기</a>
     </div>
     <div class="cta-cards">
-      <a class="cta-card" href="tel:01048920921" data-anim="up" data-delay="1"><span class="cta-ic"><svg class="ic"><use href="#i-phone"/></svg></span><span class="cta-txt"><small>전화 상담</small><strong>010-4892-0921</strong></span></a>
-      <a class="cta-card cta-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener" data-anim="up" data-delay="2"><span class="cta-ic"><svg class="ic"><use href="#i-message-circle"/></svg></span><span class="cta-txt"><small>카카오톡 상담</small><strong>edentax</strong></span></a>
+      <a class="cta-card" href="sms:01048920921" data-anim="up" data-delay="1"><span class="cta-ic"><svg class="ic"><use href="#i-message-square-text"/></svg></span><span class="cta-txt"><small>문자 상담</small><strong>010-4892-0921</strong></span></a>
+      <a class="cta-card cta-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener" data-anim="up" data-delay="2"><span class="cta-ic"><svg class="ic"><use href="#i-message-circle"/></svg></span><span class="cta-txt"><small>카카오톡 채널</small><strong>에덴택스</strong></span></a>
       <a class="cta-card" href="mailto:admin@edentax.kr" data-anim="up" data-delay="3"><span class="cta-ic"><svg class="ic"><use href="#i-file-text"/></svg></span><span class="cta-txt"><small>이메일 · 자료 보내기</small><strong>admin@edentax.kr</strong></span></a>
     </div>
   </div>
@@ -326,7 +327,7 @@
       <div class="f-info">
         <p>에덴택스 · 대표 세무사 정재욱</p>
         <p>서울시 강남구 테헤란로 151, 1202호 (역삼역 5번 출구 인근)</p>
-        <p>전화 010-4892-0921 · 팩스 0504-338-1208 · 이메일 admin@edentax.kr · 카카오톡 edentax</p>
+        <p>문자 010-4892-0921 · 팩스 0504-338-1208 · 이메일 admin@edentax.kr · 카카오톡 채널 에덴택스</p>
       </div>
       <nav class="f-menu" aria-label="사이트 메뉴">
         <a href="/about.html">에덴택스 소개</a><a href="/services.html">업무영역</a><a href="/check/">상담 체크리스트</a><a href="/column/">칼럼</a><a href="/location.html">오시는 길</a>
@@ -339,7 +340,7 @@
 </footer>
 
 <div class="quick" id="quick" aria-label="빠른 상담">
-  <a href="tel:01048920921" class="q-call"><svg class="ic"><use href="#i-phone"/></svg><span>전화</span></a>
+  <a href="sms:01048920921" class="q-call"><svg class="ic"><use href="#i-message-square-text"/></svg><span>문자</span></a>
   <a href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener" class="q-kakao"><svg class="ic"><use href="#i-message-circle"/></svg><span>카카오톡</span></a>
   <a href="/column/" class="q-col"><svg class="ic"><use href="#i-book-open"/></svg><span>칼럼</span></a>
   <button type="button" class="q-top" id="toTop" aria-label="맨 위로"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
