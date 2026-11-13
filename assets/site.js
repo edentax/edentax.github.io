@@ -125,4 +125,20 @@
     window.addEventListener("scroll", onRead, { passive: true });
     onRead();
   }
+  // 메인 유튜브 칸: 누르면 그 자리에서 재생 (스크립트가 없으면 링크로 유튜브 이동)
+  document.querySelectorAll(".yt-player[data-yt]").forEach(function (a) {
+    a.addEventListener("click", function (ev) {
+      if (a.classList.contains("is-playing")) return;
+      ev.preventDefault();
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + a.getAttribute("data-yt") + "?autoplay=1&rel=0&playsinline=1";
+      f.title = a.getAttribute("aria-label") || "유튜브 영상";
+      f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      f.referrerPolicy = "strict-origin-when-cross-origin";
+      f.allowFullscreen = true;
+      a.classList.add("is-playing");
+      a.removeAttribute("href");
+      a.appendChild(f);
+    });
+  });
 })();

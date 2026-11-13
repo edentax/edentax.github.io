@@ -1041,3 +1041,47 @@ ol, ul { padding: 0; list-style: none; }
   .adv-fields i { margin: 0 5px; }
   .adv-lec { justify-content: flex-start; font-size: 14px; margin-top: 14px !important; }
 }
+
+/* ---------- 메인: 유튜브 영상 (build_site.py build_home_youtube, 원본 brand/youtube.json) ---------- */
+.yt { background: var(--navy-900); color: #fff; overflow: hidden; }
+.yt .kicker { color: #ff6b6b; }
+.yt .sec-desc { color: rgba(225, 235, 255, .7); }
+.yt .link-more { color: #fff; }
+.yt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.yt-card { display: flex; flex-direction: column; border-radius: var(--radius); overflow: hidden; background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .1); transition: transform .45s var(--ease), border-color .45s, background .45s; }
+.yt-card:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, .22); background: rgba(255, 255, 255, .08); }
+.yt-player { position: relative; display: block; aspect-ratio: 16 / 9; background: #000; overflow: hidden; cursor: pointer; }
+.yt-player img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease), filter .4s; }
+.yt-card:hover .yt-player img { transform: scale(1.04); filter: brightness(.9); }
+.yt-play { position: absolute; left: 18px; bottom: 16px; width: 64px; height: 45px; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .35)); transform-origin: left bottom; transition: transform .3s var(--ease); }
+.yt-play svg { width: 100%; height: 100%; display: block; }
+.yt-card:hover .yt-play { transform: scale(1.12); }
+.yt-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-player.is-playing { cursor: default; }
+.yt-body { padding: 26px 30px 28px; display: flex; flex-direction: column; flex: 1; }
+.yt-speaker { font-size: 13.5px; font-weight: 700; color: var(--sky); }
+.yt-body h3 { margin-top: 8px; font-size: 23px; font-weight: 800; line-height: 1.4; letter-spacing: -0.03em; }
+.yt-desc { margin-top: 10px; font-size: 15.5px; color: rgba(225, 235, 255, .7); }
+.yt-links { margin-top: auto; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+.yt-links a { display: inline-flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; border-radius: 999px; font-size: 14.5px; font-weight: 700; transition: background .3s; }
+.yt-watch { background: #ff0033; color: #fff; }
+.yt-watch:hover { background: #ff2b55; }
+.yt-col { background: rgba(255, 255, 255, .1); color: #fff; border: 1px solid rgba(255, 255, 255, .16); }
+.yt-col:hover { background: rgba(255, 255, 255, .18); }
+@media (max-width: 860px) {
+  .yt-grid { grid-template-columns: 1fr; gap: 22px; }
+}
+@media (max-width: 640px) {
+  .yt .sec-head-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .yt-play { left: 12px; bottom: 10px; width: 50px; height: 35px; }
+  .yt-body { padding: 20px 20px 22px; }
+  .yt-body h3 { font-size: 19px; }
+  .yt-desc { font-size: 14.5px; }
+  .yt-links a { height: 40px; font-size: 14px; }
+}
+
+/* 칼럼 본문 안 유튜브 영상 */
+.video-embed { position: relative; aspect-ratio: 16 / 9; margin: 30px 0; border-radius: 18px; overflow: hidden; background: #000; }
+.video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-card:has(.is-playing), .yt-card:has(.is-playing):hover { transform: none; }
+.yt-card:has(.is-playing) .yt-player img { transform: none; }
