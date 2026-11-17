@@ -28,7 +28,6 @@
 <symbol id="i-scale" viewBox="0 0 24 24"><svg class="lucide lucide-scale" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="M7 21h10" /> <path d="M12 3v18" /> <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></symbol>
 <symbol id="i-file-check" viewBox="0 0 24 24"><svg class="lucide lucide-file-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="m9 15 2 2 4-4" /></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><svg class="lucide lucide-phone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
-<symbol id="i-message-square-text" viewBox="0 0 24 24"><svg class="lucide lucide-message-square-text" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /> <path d="M13 8H7" /> <path d="M17 12H7" /></symbol>
 <symbol id="i-message-circle" viewBox="0 0 24 24"><svg class="lucide lucide-message-circle" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol>
 <symbol id="i-map-pin" viewBox="0 0 24 24"><svg class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
 <symbol id="i-shield-check" viewBox="0 0 24 24"><svg class="lucide lucide-shield-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
@@ -81,7 +80,7 @@
       <a href="/check/" data-nav="check" class="gnb-check"><svg class="ic ic-sm"><use href="#i-list-checks"/></svg>상담 체크리스트</a>
       <a href="/column/" data-nav="column">칼럼</a>
       <a href="/location.html" data-nav="location">오시는 길</a>
-      <a class="gnb-call" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>문자 010-4892-0921</a>
+      <a class="gnb-call" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>상담 예약 010-4892-0921</a>
     </nav>
     <button class="gnb-toggle" id="gnbToggle" aria-label="메뉴 열기" aria-expanded="false">
       <svg class="ic ic-open"><use href="#i-menu"/></svg><svg class="ic ic-close"><use href="#i-x"/></svg>
@@ -164,16 +163,16 @@
 <p>첫 집을 고르실 때 "이 집이 내가 옮겨 갈 집과 같은 방향으로 움직이는가"를 꼭 물어보시기 바랍니다. 청약이라면 이 집이 신축이 됐을 때 옮겨 갈 집은 얼마가 되어 있을지 미리 생각해 두시면, 나중에 갈아타기가 훨씬 수월해질 것입니다.</p>
 </blockquote>
 <p>▶ <a href="https://youtu.be/c5CfzDBdnSk">유튜브에서 영상 보기: 갈아타서 상급지, 가능할까요?</a></p>
-<p>에덴택스는 국세청 출신 세무사가 양도·상속·증여 등 부동산 세금을 직접 봅니다. 갈아타기를 앞두고 비과세 요건과 옮길 때 드는 세금을 미리 계산해 보고 싶으시면 문자나 카카오톡으로 연락 주시기 바랍니다.</p>
+<p>에덴택스는 국세청 출신 세무사가 양도·상속·증여 등 부동산 세금을 직접 봅니다. 갈아타기를 앞두고 비과세 요건과 옮길 때 드는 세금을 미리 계산해 보고 싶으시면 상담을 예약해 주시기 바랍니다. 개별 사안은 보유 주택과 취득·양도 시점을 확인해야 정확히 말씀드릴 수 있어 예약 상담으로 안내드립니다.</p>
 <p>※ 2026년 11월 10일 기준입니다. 지역별 상승률은 직방(2025.9~2026.8), KB부동산·한국부동산원 월간 자료를 인용한 보도 기준이며, 시장 흐름에 대한 내용은 개인 의견으로 매수를 권하거나 시세를 전망하는 글이 아닙니다.</p>
 <p>※ 본 글은 세무·부동산 분석을 위한 참고자료로, 개별 세무상담이나 신고 검토를 대체하지 않으며 투자·청약을 권유하지 않습니다. 세금 신고 및 투자 결정 전 전문가의 검토를 받으시기 바라며, 이를 활용한 판단과 결과의 책임은 이용자에게 있습니다.</p>
       </div>
       
       <div class="article-banner">
-        <img src="banner.png" alt="에덴택스 상담 안내 - 국세청 출신 정재욱 세무사, 문자 010-4892-0921, 카카오톡 채널 에덴택스" loading="lazy">
+        <img src="banner.png" alt="에덴택스 상담 안내 - 국세청 출신 정재욱 세무사, 상담 예약 010-4892-0921, 카카오톡 채널 에덴택스" loading="lazy">
         <div class="article-banner-links">
-          <a class="btn btn-primary" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>문자 상담 010-4892-0921</a>
-          <a class="btn btn-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 채널 에덴택스</a>
+          <a class="btn btn-primary" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>상담 예약 010-4892-0921</a>
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 채널 '에덴택스'</a>
         </div>
       </div>
       <p class="article-foot"><svg class="ic ic-sm"><use href="#i-circle-alert"/></svg>이 글은 2026년 11월 기준 법령과 자료를 바탕으로 작성했습니다. 개별 상황에 따라 세금이 달라질 수 있으니 신고 전 전문가와 확인하시기 바랍니다.</p>
@@ -185,8 +184,8 @@
         <p class="author-badge"><svg class="ic ic-sm"><use href="#i-badge-check"/></svg>국세청 출신 세무사</p>
         <p class="author-name">정재욱 세무사</p>
         <p class="author-desc">양도·상속·증여 등 재산세 전문 세무사</p>
-        <a class="btn btn-primary btn-block" href="sms:01048920921"><svg class="ic"><use href="#i-message-square-text"/></svg>010-4892-0921</a>
-        <a class="btn btn-kakao btn-block" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 상담</a>
+        <a class="btn btn-primary btn-block" href="tel:01048920921"><svg class="ic"><use href="#i-phone"/></svg>상담 예약 010-4892-0921</a>
+        <a class="btn btn-kakao btn-block" href="https://pf.kakao.com/_GXuln" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg>카카오톡 채널 '에덴택스'</a>
       </div>
     </aside>
   </div>
@@ -197,7 +196,7 @@
     <div class="sec-head sec-head-row"><div><p class="kicker">MORE</p><h2>다른 칼럼</h2></div><a class="link-more" href="/column/">칼럼 전체 보기<svg class="ic ic-sm"><use href="#i-arrow-right"/></svg></a></div>
     <div class="col-tiles">
 <a class="col-card col-tile" href="/column/family-corporation-tax-saving-basics/" data-anim="up" data-cat="상속·증여">
-  <div class="col-thumb"><img src="/column/family-corporation-tax-saving-basics/thumbnail.png" alt="초보자도 이해하는 가족법인 절세 원리 (2026년 11월)" loading="lazy" width="640" height="640"></div>
+  <div class="col-thumb"><img src="/column/family-corporation-tax-saving-basics/thumb.webp" alt="초보자도 이해하는 가족법인 절세 원리 (2026년 11월)" loading="lazy" width="640" height="640"></div>
   <div class="col-body">
     <span class="col-cat">상속·증여</span>
     <h3>초보자도 이해하는 가족법인 절세 원리 (2026년 11월)</h3>
@@ -233,13 +232,13 @@
   <div class="wrap cta-inner">
     <div class="cta-copy" data-anim="up">
       <p class="kicker kicker-light">CONTACT</p>
-      <h2>세금 결정 전에,<br>먼저 물어보세요.</h2>
-      <p>계약서에 도장 찍기 전, 증여하기 전, 신고기한이 다가오기 전. <br class="pc">상황을 알려 주시면 확인할 사항부터 정리해 드립니다.</p>
+      <h2>세금 결정 전에,<br>상담을 예약하세요.</h2>
+      <p>계약서에 도장 찍기 전, 증여하기 전, 신고기한이 다가오기 전. <br class="pc">1:1 세무 상담은 예약제로 운영합니다. 개별 사안은 보유 주택과 취득·양도 시점을 확인해야 정확히 말씀드릴 수 있어 예약 상담으로 안내드립니다.</p>
       <a class="btn btn-ghost cta-check" href="/check/"><svg class="ic"><use href="#i-list-checks"/></svg>상담 체크리스트로 먼저 확인하기</a>
     </div>
     <div class="cta-cards">
-      <a class="cta-card" href="sms:01048920921" data-anim="up" data-delay="1"><span class="cta-ic"><svg class="ic"><use href="#i-message-square-text"/></svg></span><span class="cta-txt"><small>문자 상담</small><strong>010-4892-0921</strong></span></a>
-      <a class="cta-card cta-kakao" href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener" data-anim="up" data-delay="2"><span class="cta-ic"><svg class="ic"><use href="#i-message-circle"/></svg></span><span class="cta-txt"><small>카카오톡 채널</small><strong>에덴택스</strong></span></a>
+      <a class="cta-card" href="tel:01048920921" data-anim="up" data-delay="1"><span class="cta-ic"><svg class="ic"><use href="#i-phone"/></svg></span><span class="cta-txt"><small>상담 예약</small><strong>010-4892-0921</strong></span></a>
+      <a class="cta-card cta-kakao" href="https://pf.kakao.com/_GXuln" target="_blank" rel="noopener" data-anim="up" data-delay="2"><span class="cta-ic"><svg class="ic"><use href="#i-message-circle"/></svg></span><span class="cta-txt"><small>카카오톡 채널</small><strong>에덴택스</strong></span></a>
       <a class="cta-card" href="mailto:admin@edentax.kr" data-anim="up" data-delay="3"><span class="cta-ic"><svg class="ic"><use href="#i-file-text"/></svg></span><span class="cta-txt"><small>이메일 · 자료 보내기</small><strong>admin@edentax.kr</strong></span></a>
     </div>
   </div>
@@ -265,7 +264,7 @@
       <div class="f-info">
         <p>에덴택스 · 대표 세무사 정재욱</p>
         <p>서울시 강남구 테헤란로 151, 1202호 (역삼역 5번 출구 인근)</p>
-        <p>문자 010-4892-0921 · 팩스 0504-338-1208 · 이메일 admin@edentax.kr · 카카오톡 채널 에덴택스</p>
+        <p>상담 예약 010-4892-0921 · 팩스 0504-338-1208 · 이메일 admin@edentax.kr · 카카오톡 채널 '에덴택스'</p>
       </div>
       <nav class="f-menu" aria-label="사이트 메뉴">
         <a href="/about.html">에덴택스 소개</a><a href="/services.html">업무영역</a><a href="/check/">상담 체크리스트</a><a href="/column/">칼럼</a><a href="/location.html">오시는 길</a>
@@ -278,8 +277,8 @@
 </footer>
 
 <div class="quick" id="quick" aria-label="빠른 상담">
-  <a href="sms:01048920921" class="q-call"><svg class="ic"><use href="#i-message-square-text"/></svg><span>문자</span></a>
-  <a href="http://pf.kakao.com/_GXuln" target="_blank" rel="noopener" class="q-kakao"><svg class="ic"><use href="#i-message-circle"/></svg><span>카카오톡</span></a>
+  <a href="tel:01048920921" class="q-call"><svg class="ic"><use href="#i-phone"/></svg><span>예약</span></a>
+  <a href="https://pf.kakao.com/_GXuln" target="_blank" rel="noopener" class="q-kakao"><svg class="ic"><use href="#i-message-circle"/></svg><span>카카오톡</span></a>
   <a href="/column/" class="q-col"><svg class="ic"><use href="#i-book-open"/></svg><span>칼럼</span></a>
   <button type="button" class="q-top" id="toTop" aria-label="맨 위로"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
 </div>
